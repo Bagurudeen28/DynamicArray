@@ -1,0 +1,2 @@
+# DynamicArray
+Dyanamic Array craetion
